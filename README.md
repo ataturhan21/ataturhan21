@@ -9,7 +9,7 @@ Dallas, Texas, United States
 
 I build local AI systems and turn them into useful products. My work spans LLM deployment, retrieval and agents, backend engineering, evaluation, and engineering leadership.
 
-**[Portfolio](https://ataturhan21.github.io/) · [ataturhan.com](https://ataturhan.com/) · [Solarity AI](https://solarityai.com/) · [LinkedIn](https://www.linkedin.com/in/ataturhan21/) · [Writing](https://medium.com/@ataturhan21) · [Email](mailto:ataturhan21@gmail.com)**
+**[Portfolio](https://ataturhan21.github.io/) · [ataturhan.com](https://ataturhan.com/) · [Solarity AI](https://solarityai.com/) · [LinkedIn](https://www.linkedin.com/in/ataturhan21/) · [Writing](https://medium.com/@ataturhan21) · [Email](mailto:hello@solarityai.com)**
 
 <p>
   <a href="https://github.com/ataturhan21?tab=followers"><img src="https://img.shields.io/github/followers/ataturhan21?label=Followers&amp;style=flat-square&amp;color=856323&amp;logo=github" alt="GitHub followers"></a>
@@ -133,7 +133,7 @@ Algorithms, data structures, and contest practice. Browse my [LeetCode solutions
 
 B.Sc. in Artificial Intelligence Engineering from **TOBB ETÜ** and M.S. in Computer Science from **Maharishi International University**, with **4.0/4.0 GPAs and valedictorian honors in both programs**. Founder of the [TOBB ETÜ Computer Science Community](https://github.com/TOBB-ETU-CS-Community).
 
-For AI engineering collaborations, product partnerships, or Solarity AI inquiries, connect on [LinkedIn](https://www.linkedin.com/in/ataturhan21/) or [email me](mailto:ataturhan21@gmail.com).
+For AI engineering collaborations, product partnerships, or Solarity AI inquiries, connect on [LinkedIn](https://www.linkedin.com/in/ataturhan21/) or [email me](mailto:hello@solarityai.com).
 
 ---
 
