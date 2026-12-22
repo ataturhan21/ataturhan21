@@ -4,7 +4,9 @@
 
 # Ata Turhan
 
-**AI Engineer & Manager at HP · Founder & CEO of [Solarity AI](https://solarityai.com/)**  
+**Live demo:** https://ataturhan21.github.io/
+
+**AI Engineer & Manager at HP · Founder of [Solarity AI](https://solarityai.com/)**  
 Dallas, Texas, United States
 
 I build local AI systems and turn them into useful products. My work spans LLM deployment, retrieval and agents, backend engineering, evaluation, and engineering leadership.
@@ -134,6 +136,8 @@ Algorithms, data structures, and contest practice. Browse my [LeetCode solutions
 B.Sc. in Artificial Intelligence Engineering from **TOBB ETÜ** and M.S. in Computer Science from **Maharishi International University**, with **4.0/4.0 GPAs and valedictorian honors in both programs**. Founder of the [TOBB ETÜ Computer Science Community](https://github.com/TOBB-ETU-CS-Community).
 
 For AI engineering collaborations, product partnerships, or Solarity AI inquiries, connect on [LinkedIn](https://www.linkedin.com/in/ataturhan21/) or [email me](mailto:hello@solarityai.com).
+
+[What is proven about this page](https://github.com/ataturhan21/ataturhan21/blob/main/docs/what-is-proven.md). Check it yourself on a fresh clone with `./start.sh`.
 
 ---
 
