@@ -10,6 +10,8 @@ on:
       - .pre-commit-config.yaml
       - .github/scripts/**
       - .github/workflows/profile-checks.yml
+      - docs/**
+      - start.sh
       - tests/**
 
 permissions:
@@ -33,3 +35,5 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: Verify checks did not modify the profile
         run: git diff --exit-code -- README.md
+      - name: 1-command start
+        run: ./start.sh
