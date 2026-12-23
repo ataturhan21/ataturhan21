@@ -80,7 +80,7 @@ class ProfileRenderingTests(unittest.TestCase):
     def test_local_images_exist(self):
         for name in ("README.md", "PROJECTS.md"):
             text = (ROOT / name).read_text(encoding="utf-8")
-            for src in re.findall(r'src="\./([^"]+)"', text):
+            for src in re.findall(r'src(?:set)?="\./([^"]+)"', text):
                 with self.subTest(file=name, src=src):
                     self.assertTrue((ROOT / src).is_file())
 
@@ -89,6 +89,14 @@ class ProfileRenderingTests(unittest.TestCase):
         banner = (ROOT / "assets/profile-banner.svg").read_text(encoding="utf-8")
         self.assertNotIn("<text", banner)
         self.assertNotRegex(banner, r'href="(?!data:|#)')
+
+    def test_stats_cards_need_no_fetches_or_scripts(self):
+        # GitHub shows the cards as images, which can't run scripts or load fonts or other files.
+        for name in ("stats-card.svg", "stats-card-phone.svg"):
+            card = (ROOT / "assets" / name).read_text(encoding="utf-8")
+            with self.subTest(file=name):
+                self.assertNotRegex(card, r"<script|@import|@font-face")
+                self.assertNotRegex(card, r'href="(?!data:|#)|url\((?!#)')
 
     def test_links_to_the_personal_sites(self):
         text = (ROOT / "README.md").read_text(encoding="utf-8")

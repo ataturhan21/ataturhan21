@@ -20,6 +20,13 @@ I build local AI systems and turn them into useful products. My work spans LLM d
 
 [Projects](#user-content-selected-engineering-work) · [Stack](#user-content-technical-focus) · [GitHub activity](#user-content-github-activity) · [Problem solving](#user-content-problem-solving) · [Background](#user-content-background)
 
+<p align="center">
+  <picture>
+    <source media="(min-width: 1200px)" srcset="./assets/stats-card.svg">
+    <img src="./assets/stats-card-phone.svg" alt="Ata Turhan in numbers: commits in the last 30 days, stars, followers, public repositories and main languages">
+  </picture>
+</p>
+
 ## What I'm building
 
 - **At HP:** local AI applications, model deployment, evaluation, and engineering leadership. Explore [Aware Care](https://github.com/ataturhan21/HP-Edge-AI-Demo-Aware-Care), a public demonstration of local inference on HP ZGX.
